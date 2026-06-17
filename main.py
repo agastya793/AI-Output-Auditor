@@ -1,7 +1,4 @@
-"""
-main.py — AI Output Auditor
-Run this file to execute the full audit pipeline.
-"""
+
 
 import sys
 import os
@@ -81,4 +78,4 @@ if __name__ == "__main__":
     generate_report(results, OUTPUT_PATH)
 
     print_summary(results)
-    print(f"\n  📁 Report ready at: {OUTPUT_PATH}\n")
+    print(f"\n   Report ready at: {OUTPUT_PATH}\n")
