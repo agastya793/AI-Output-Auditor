@@ -1,9 +1,6 @@
 """
 Verification engine: fetches Wikipedia summaries and checks AI answers against them.
 Uses fuzzy matching to handle partial/different phrasings.
-
-When running locally, Wikipedia calls work fine.
-The OFFLINE_CACHE below is used as a fallback (demo / sandboxed environments).
 """
 
 import time
